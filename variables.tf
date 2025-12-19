@@ -27,15 +27,3 @@ variable "owner" {
   type    = string
   default = "Maciej Borowy"
 }
-
-variable "acr_login_server" {
-  type = string
-}
-
-variable "acr_admin_username" {
-  type = string
-}
-
-variable "acr_admin_password" {
-  type = string
-}
